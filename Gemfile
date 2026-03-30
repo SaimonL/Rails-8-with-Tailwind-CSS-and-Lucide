@@ -16,7 +16,7 @@ gem "turbo-rails"
 gem "stimulus-rails"
 
 gem "tailwindcss-rails", "~> 4.4"
-gem "lucide-rails", "~> 0.7.3"
+gem "lucide-rails", "~> 0.7.4"
 
 # Use Active Model has_secure_password [https://guides.rubyonrails.org/active_model_basics.html#securepassword]
 # gem "bcrypt", "~> 3.1.7"
